@@ -62,10 +62,10 @@ const Home = () => {
           </div>
 
           <div className="container mx-auto">
-            <div className="lg:w-1/2 mx-auto p-10 bg-white shadow-2xl rounded-lg">
-              <label className="text-2xl md:text-3xl font-bold text-gray-800 text-center block mb-4 md:mb-10" htmlFor="name">Seach By Shop Name</label>
+            <div className="lg:w-1/2 mx-auto p-10 backdrop-blur-sm bg-black/40 shadow-2xl rounded-lg">
+              <label className="text-2xl md:text-3xl font-bold text-white text-center block mb-4 md:mb-10" htmlFor="name">Search By Shop Name</label>
               <div className="relative">
-                <input className="appearance-none border-2 pl-10 border-gray-300 hover:border-gray-400 transition-colors rounded-md w-full py-2 px-3 text-gray-800 leading-tight focus:outline-none focus:ring-purple-600 focus:border-pink-600 focus:shadow-outline" id="name" type="text" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} placeholder="Search..." />
+                <input className="appearance-none text-white border-2 pl-10 border-gray-300 hover:border-gray-400 transition-colors rounded-md w-full py-2 px-3 leading-tight focus:outline-none focus:ring-purple-600 focus:border-pink-600 focus:shadow-outline" id="name" type="text" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} placeholder="Search..." />
                 <div className="absolute right-0 inset-y-0 flex items-center">
                   <svg onClick={() => setSearchTerm("")} xmlns="http://www.w3.org/2000/svg" className="-ml-1 mr-3 h-5 w-5 text-pink-600 hover:text-pink-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -80,7 +80,7 @@ const Home = () => {
 
 
             </div>
-            {filteredReviews.length > 0 ? (
+            {searchTerm.trim() === "" ? <ReviewList reviews={reviews} deleteReview={deleteReview} onEdit={openEditModal} /> : filteredReviews.length > 0 ? (
               <ReviewList reviews={filteredReviews} deleteReview={deleteReview} onEdit={openEditModal} />
             ) : (
               <h2 className="text-center text-white text-2xl md:text-3xl lg:text-4xl font-semibold my-10">

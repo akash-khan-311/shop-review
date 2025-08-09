@@ -21,6 +21,7 @@ const EditModal = ({ review, onUpdate, onClose, modalOpen }: Props) => {
     setRating(review?.rating ?? 5);
   }, [review]);
 
+  // Handle form submission
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!shop.trim() || !text.trim() || !review) return;
@@ -42,9 +43,6 @@ const EditModal = ({ review, onUpdate, onClose, modalOpen }: Props) => {
     });
 
   };
-
-
-
   if (!modalOpen || !review) return null;
 
   return (

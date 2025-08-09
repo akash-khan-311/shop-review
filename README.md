@@ -1,69 +1,53 @@
-# React + TypeScript + Vite
+# 🛍️ Online Shop Experience Review App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and user-friendly React + TypeScript application for submitting and viewing reviews about online shopping experiences. Built with Tailwind CSS and using `localStorage` for data persistence.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Add reviews with **Shop Name**, **Review Text**, and **Rating (1–5)**.
+- Edit reviews via a modal, updating the date accordingly.
+- Delete reviews with confirmation using SweetAlert2.
+- Search reviews by shop name — case-insensitive, matches from the start of the name.
+- Show all reviews when search input is cleared.
+- Data persistence via `localStorage`.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ⚙️ Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- **React** + **TypeScript**
+- **Tailwind CSS**
+- **react-hook-form**
+- **SweetAlert2**
+- **localStorage**
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## 📦 Installation & Setup
+
+```bash
+git clone https://github.com/akash-khan-311/shop-review
+cd shop-review
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Time Taken
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **Approximately 3.5 hours**
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Possible Improvements
+
+- **Add authentication for user-specific reviews.**
+
+- **Integrate a backend (Node.js + MongoDB) for storing data.**
+
+- **Enhance search with fuzzy matching or debounce.**
+
+- **Add pagination or infinite scrolling.**
+
+- **Write unit and integration tests.**
+
+- **Further improve mobile responsiveness.**

@@ -28,17 +28,17 @@ const ReviewCard = ({ review, deleteReview, onEdit }: Props) => {
   }
 
   return (
-    <div className="backdrop-blur-3xl bg-white/80 p-8 rounded-lg shadow-2xl">
+    <div className="backdrop-blur-sm bg-white/10 p-8 rounded-lg shadow-2xl text-white">
       <div className="flex justify-between items-center mb-2">
-        <h2 className="font-bold text-xl text-black">{review.shop}</h2>
+        <h2 className="font-bold text-xl">{review.shop}</h2>
         <span className="text-yellow-600 text-2xl">
           {"★".repeat(review.rating)}{"☆".repeat(5 - review.rating)}
         </span>
       </div>
 
-      <p className="text-gray-700 mb-2 italic font-medium break-words whitespace-normal">“{review.text}”</p>
+      <p className="text-gray-400 mb-2 italic font-medium break-words whitespace-normal">“{review.text}”</p>
       <div className="mt-10">
-        <p className=" text-gray-800 ">Date: {review.date}</p>
+        <p className=" text-gray-100 ">Date: {review.date}</p>
         <div className="flex justify-between items-center mt-1">
           <button
             onClick={() => handleDelete(review.id)}

@@ -35,7 +35,7 @@ const ReviewForm = ({ addReview }: Props) => {
     reset();
   };
   return (
-    <div className="backdrop-blur-lg bg-white/30 p-4 md:p-10 shadow-2xl rounded-lg mb-6">
+    <div className=" backdrop-blur-sm bg-black/40 p-4 md:p-10 shadow-2xl rounded-lg mb-6">
       <h2 className="text-white text-2xl md:text-3xl lg:text-4xl font-semibold my-4 text-center">Add a Review</h2>
       <form onSubmit={handleSubmit(onSubmit)} >
         <Field required={true}

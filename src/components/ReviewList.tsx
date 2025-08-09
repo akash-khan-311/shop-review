@@ -9,7 +9,7 @@ type Props = {
 const ReviewList = ({ reviews, deleteReview, onEdit }: Props) => {
   return (
     <div>
-      {reviews.length === 0 && <div className="text-center">
+      {reviews.length === 0 && <div className="text-center my-10">
         <h2 className="text-white text-center text-2xl md:text-3xl lg:text-4xl font-semibold">No reviews yet</h2>
         <p className="text-gray-200 text-lg md:text-xl">Please add a review</p>
       </div>}

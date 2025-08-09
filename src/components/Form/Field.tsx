@@ -34,8 +34,6 @@ const Field = ({ label, children, htmlFor, error, required }: FieldProps) => {
     </div>
   );
 };
-
-// getChildId ফাংশন - children থেকে প্রথম id পাওয়া চেষ্টা করবে
 const getChildId = (children: React.ReactNode): string | undefined => {
   const childrenArray = React.Children.toArray(children) as React.ReactElement<any>[];
 
